@@ -1,0 +1,121 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:Arial;
+background:linear-gradient(135deg,#253062,#3d4fa3);
+color:white;
+min-height:100vh;
+}
+
+/* HEADER */
+
+.header{
+text-align:center;
+padding:40px;
+}
+
+.header-title{
+font-size:35px;
+margin-bottom:10px;
+}
+
+/* RESULTADO */
+
+.answer{
+text-align:center;
+font-size:22px;
+font-weight:bold;
+margin-bottom:20px;
+}
+
+/* CONTENEDOR */
+
+.figure{
+width:90%;
+margin:auto;
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:25px;
+}
+
+/* CAJAS */
+
+.box{
+width:280px;
+background:white;
+color:#333;
+border-radius:10px;
+box-shadow:0 10px 20px rgba(0,0,0,0.3);
+overflow:hidden;
+transition:0.3s;
+}
+
+.box:hover{
+transform:translateY(-10px);
+}
+
+/* HEADER */
+
+.box-header{
+background:#253062;
+color:white;
+text-align:center;
+padding:15px;
+}
+
+/* CONTENIDO */
+
+.box-main{
+padding:20px;
+text-align:center;
+}
+
+.box-main__input{
+width:90%;
+padding:10px;
+margin:8px 0;
+border-radius:5px;
+border:1px solid #ccc;
+}
+
+.box-main__btn{
+padding:10px 15px;
+margin:5px;
+border:none;
+background:#253062;
+color:white;
+border-radius:5px;
+cursor:pointer;
+transition:0.3s;
+}
+
+.box-main__btn:hover{
+background:#3d4fa3;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:900px){
+
+.box{
+width:45%;
+}
+
+}
+
+@media(max-width:600px){
+
+.box{
+width:90%;
+}
+
+.header-title{
+font-size:28px;
+}
+
+}

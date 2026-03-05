@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Calculadora de Figuras</title>
+
+<link rel="stylesheet" href="main.css">
+
+<!-- Iconos -->
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<header class="header">
+
+<h1 class="header-title">
+<i class="fa-solid fa-shapes"></i>
+Calculadora de Figuras Geométricas
+</h1>
+
+<p class="header-description">
+Calcula área y perímetro fácilmente
+</p>
+
+</header>
+
+<div class="answer">
+<p id="resultado">Resultado: ---</p>
+</div>
+
+<section class="figure">
+
+<!-- CUADRADO -->
+
+<div class="box">
+
+<div class="box-header">
+<h2><i class="fa-regular fa-square"></i> Cuadrado</h2>
+</div>
+
+<div class="box-main">
+
+<input id="ladoCuadrado" class="box-main__input" type="number" placeholder="Lado">
+
+<button onclick="perimetroCuadrado()" class="box-main__btn">Perímetro</button>
+
+<button onclick="areaCuadrado()" class="box-main__btn">Área</button>
+
+</div>
+
+</div>
+
+<!-- RECTANGULO -->
+
+<div class="box">
+
+<div class="box-header">
+<h2><i class="fa-regular fa-square"></i> Rectángulo</h2>
+</div>
+
+<div class="box-main">
+
+<input id="baseRect" class="box-main__input" type="number" placeholder="Base">
+
+<input id="alturaRect" class="box-main__input" type="number" placeholder="Altura">
+
+<button onclick="perimetroRect()" class="box-main__btn">Perímetro</button>
+
+<button onclick="areaRect()" class="box-main__btn">Área</button>
+
+</div>
+
+</div>
+
+<!-- TRIANGULO -->
+
+<div class="box">
+
+<div class="box-header">
+<h2><i class="fa-solid fa-play"></i> Triángulo</h2>
+</div>
+
+<div class="box-main">
+
+<input id="baseTri" class="box-main__input" type="number" placeholder="Base">
+
+<input id="alturaTri" class="box-main__input" type="number" placeholder="Altura">
+
+<button onclick="areaTri()" class="box-main__btn">Área</button>
+
+</div>
+
+</div>
+
+<!-- CIRCULO -->
+
+<div class="box">
+
+<div class="box-header">
+<h2><i class="fa-regular fa-circle"></i> Círculo</h2>
+</div>
+
+<div class="box-main">
+
+<input id="radio" class="box-main__input" type="number" placeholder="Radio">
+
+<button onclick="perimetroCir()" class="box-main__btn">Circunferencia</button>
+
+<button onclick="areaCir()" class="box-main__btn">Área</button>
+
+</div>
+
+</div>
+
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
